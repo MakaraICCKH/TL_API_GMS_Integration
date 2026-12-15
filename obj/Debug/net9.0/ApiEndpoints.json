@@ -1,0 +1,118 @@
+[
+  {
+    "ContainingType": "CoreWebAPI.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "Api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user",
+        "Type": "CoreWebAPI.Model.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.BPsController",
+    "Method": "GetBPs",
+    "RelativePath": "api/customers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.BPsController",
+    "Method": "GetBPAddresses",
+    "RelativePath": "api/customers/Addresses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.BPsController",
+    "Method": "GetBPContactPersons",
+    "RelativePath": "api/customers/ContactPersons",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.BPsController",
+    "Method": "GetBPGroup",
+    "RelativePath": "api/customers/Group",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetItems",
+    "RelativePath": "api/items",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetItemBrands",
+    "RelativePath": "api/items/ItemBrand",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetItemGroups",
+    "RelativePath": "api/items/ItemGroup",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetItemStock",
+    "RelativePath": "api/items/ItemStock",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetTaxGroups",
+    "RelativePath": "api/items/TaxGroup",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CoreWebAPI.Controllers.ItemsController",
+    "Method": "GetWarehouses",
+    "RelativePath": "api/items/Warehouse",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
